@@ -1,0 +1,19 @@
+===BEGIN LAB1 SUBMISSION===
+student_id: 6705140078
+timestamp: 2026-09-01T07:29:38Z
+hostname: ubuntu
+---[user: getent passwd]---
+(MISSING user alice467)
+---[group: getent group]---
+(MISSING group netadmins)
+---[user-in-group: id]---
+(cannot id alice467)
+---[file stat: home file mode/owner]---
+(MISSING file report_6816.txt)
+---[sshd effective config]---
+port 2472
+permitrootlogin no
+passwordauthentication no
+---[integrity]---
+sshd_sha256: fca66e88a764bc4a46362eea839357238f857243ca691c83b0080ce6be6d5f02
+===END LAB1 SUBMISSION===
